@@ -48,7 +48,7 @@ class Config {
 	 *
 	 * @return mixed
 	 */
-	public function get(string $key, mixed $default = null): mixed {
+	public function get(string $key, mixed $default = ''): mixed {
 		return $this->data[$key] ?? $default;
 	}
 
