@@ -21,7 +21,7 @@
     "php": ">=8.2",
     "ext-curl": "*",
     "scssphp/scssphp": "^2.1",
-    "twig/twig": "^3.30"
+    "twig/twig": "^3.31"
   },
   "autoload-dev": {
     "psr-4": {
